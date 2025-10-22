@@ -18,21 +18,7 @@ class SensorController extends Controller
         $kelembapanTanah = $request->input('kelembapanTanah');
         $lokasi = $request->input('lokasi');
 
-        switch($lokasi) {
-            case '1';
-            return "Dayeuhkolot";
-            break;
-
-            case '2';
-            return "Baleendah";
-            break;
-
-            case '3';
-            return "Majalaya";
-            break;
-
-            default:
-        }
         return view('hasilSensor', compact('ketinggianAir', 'curahHujan', 'kelembapanTanah', 'lokasi'));
+
     }
 }
